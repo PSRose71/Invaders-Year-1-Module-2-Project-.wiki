@@ -7,3 +7,7 @@ A: I was using the movement prototype provided in READ: 11.4 as a base to figure
 A: Changing the number of columns works just fine, but making more rows than the amount of items in invaderTypes will crash the game.
 * Q: How did you ensure all the invaders moved together?  
 A: The function that handles moving them is called on each invader in the list one at a time each frame. Ergo, none of the invaders will step out of line.
+* Q: Why did you choose to use collidelist?  
+A: I already had a list to store the invaders, and they happened to use rect objects, so I knew I had to use collidelist to make collision detection easier on myself.
+* Q: What caused the crash when an invader was shot?  
+A: Deleting an object from a list while the list is being searched through with a for loop causes an index error.
