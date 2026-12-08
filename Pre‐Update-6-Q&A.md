@@ -31,3 +31,11 @@ A: The game takes a number stored in a .txt file and stores it in the highscore 
 A: Since the barriers are object-oriented, as well as having a rect for their hitbox, they have a property that stores their health. This starts at 10 and decreases by 1 every time they get hit. I made sure both the player and invader bullets would trigger the function that causes the barriers to take damage.
 * Q: Why did the game crash when destroying the first invader of the fifth wave?  
 A: I messed up in writing! It was actually the first invader of the NINTH wave, and it happened because the game would check the first index of the list that stored the extra life thresholds, which get deleted as they are met. Once wave 9 started, you would have 5400 points and the list would be empty, which was what caused the crash.
+
+**Update 5**
+* Q: Why did you decide to restructure your code?  
+A: Object-oriented programming is simply something I have not tried yet, especially the part where you add functions directly to an object. I use GameMaker, so usually I have to write scripts on their own and call them through instances.
+* Q: What was difficult about converting the game to OOP?  
+A: The hardest thing about converting the game to object-oriented programming was remaking the collidelist sections. Since the fleet of invaders was no longer a list of rects, I had to look up how I would have the collidelist sections work, to varying degrees of success.
+* Q: How did you establish the game still worked after the conversion?  
+A: Extensive testing at the end of each converted bit of the code. Extensive is in air quotes because usually I only encountered one or two bugs, most of which were caused by things I forgot to convert.
