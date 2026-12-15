@@ -22,6 +22,4 @@ Another benefit of converting the game to OOP was that I could store each barrie
 I converted the different sections of the game in stages, testing the game after each change. Most of the problems I encountered were caused by references to the original variables that I had overlooked when converting the code. Testing each section separately helped me identify which changes had introduced these problems. The aim of restructuring the code was to maintain the existing gameplay while making the programme easier to understand, modify and develop further.
 
 My remaining priorities are to complete the conversion to OOP, introduce the bonus invader and carry out further testing before submission.
-
-
-
+<img width="1134" height="718" alt="image" src="https://github.com/user-attachments/assets/4fcf2336-d617-48fb-be61-72d7862093e4" />
